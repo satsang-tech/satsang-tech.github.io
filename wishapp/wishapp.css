@@ -1,0 +1,36 @@
+/* WishApp's product page reuses the studio navigation, typography and footer. */
+.wishapp-hero { display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,.9fr); gap: 44px; align-items: center; }
+.wishapp-identity { display: flex; align-items: center; gap: 14px; margin-bottom: 24px; }
+.wishapp-identity img { width: 64px; height: 64px; border-radius: 14px; }
+.wishapp-identity .eyebrow { margin: 0; }
+.wishapp-identity p { font-size: 14px; color: var(--slate); margin-top: 4px; }
+.wishapp-banner { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }
+.wishapp-page .page-intro h1 { font-size: clamp(38px,4.3vw,58px); }
+.wishapp-page .btn-primary { background: #076e64; color: #fff; }
+.wishapp-page .btn-primary:hover { background: #09574f; }
+.wishapp-page .cell .num { color: #076e64; }
+.wishapp-flow { display: grid; grid-template-columns: minmax(0,.9fr) minmax(0,1.1fr); gap: 44px; align-items: center; }
+.wishapp-flow ol { padding-left: 24px; color: var(--slate); }
+.wishapp-flow li { margin-bottom: 20px; padding-left: 6px; }
+.wishapp-flow li strong { color: var(--ink); }
+.wishapp-examples { margin: 0; min-width: 0; }
+.wishapp-shots { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
+.wishapp-shots img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; }
+.wishapp-examples figcaption { margin-top: 16px; font-size: 13px; color: var(--slate); }
+.wishapp-note { margin-top: 22px; font-size: 14px; color: var(--slate); max-width: 68ch; }
+.wishapp-privacy { padding: 28px; background: #e8f3ec; border: 1px solid #cbded1; border-radius: 8px; }
+.wishapp-privacy h2 { font: 500 clamp(27px,3vw,38px)/1.2 var(--serif); margin-bottom: 18px; }
+.wishapp-privacy p { color: var(--slate); max-width: 76ch; }
+.wishapp-privacy .hero-actions { margin-top: 24px; }
+.wishapp-support p { margin-top: 16px; color: var(--slate); }
+@media (max-width: 960px) {
+  .wishapp-hero, .wishapp-flow { grid-template-columns: minmax(0,1fr); gap: 32px; }
+  .wishapp-hero > div, .wishapp-flow > div { min-width: 0; }
+  .wishapp-banner { max-width: 680px; }
+  .wishapp-shots { max-width: 560px; }
+}
+@media (max-width: 400px) {
+  .wishapp-privacy { padding: 20px; }
+  .wishapp-shots { gap: 10px; }
+  .wishapp-page .hero-actions { gap: 12px; }
+}
