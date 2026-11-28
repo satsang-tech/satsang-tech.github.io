@@ -12,8 +12,8 @@ on October 11, 2026. All five source pages are included:
 - Contact: `contact.html`
 
 `apps.html` retains the existing app descriptions and support information, with
-links from the homepage and every page's header and footer. Policy wording and
-public URLs are unchanged. Each policy page shares the website navigation and
+links from the homepage and every page's header and footer. Public policy URLs
+are stable. Each policy page shares the website navigation and
 includes explicit return links at the bottom.
 
 - Keepsake: https://satsang-tech.github.io/keepsake/privacy-policy.html
@@ -35,7 +35,7 @@ JavaScript-disabled visitors can use the direct email links.
 
 ## Shared assets
 
-All nine pages share the same header, footer, typography, colors, content grid,
+All pages share the same header, footer, typography, colors, content grid,
 page introductions and spacing rules in `style.css`. Policy articles use a
 narrower reading width within the shared grid. `main.js` handles the mobile menu
 and email draft preparation. No build is required.
@@ -76,3 +76,30 @@ from being combined with updated markup; update it when changing shared assets.
   and no blank gap above the footer. Visually reviewed desktop and mobile layouts.
 - Rechecked the privacy-page mobile menu, Escape key, return to Home and contact
   draft preparation/invalidation. No browser errors and no email sent.
+
+## WishApp update — November 28, 2026
+
+- Product and support page: https://satsang-tech.github.io/wishapp/
+- Stable privacy-policy URL for Play Console: https://satsang-tech.github.io/wishapp/privacy-policy.html
+- Data-request instructions: https://satsang-tech.github.io/wishapp/privacy-policy.html#data-requests
+- Updated the app directory and WishApp policy for greeting cards, photo stories,
+  saved wishes, image copying, read-only native Google authorization, encrypted
+  credential storage and version-dependent Android backup behavior.
+- Disclosed community uploads/lookups, Ask-link data and encrypted cloud-backup
+  metadata separately. Turning sharing off is not represented as server deletion.
+- Retained the existing commitment to process deletion requests within 7 business
+  days, at the app owner's direction. This remains an operational commitment;
+  this website change does not verify or change server-side deletion code.
+- Older Google authentication/backup behavior is distinguished from the
+  security-updated builds so the policy also describes users on earlier releases.
+- Screenshots contain fictional names/dates and an AI-generated demonstration
+  portrait, with that fact stated beside the examples. No real user data, app
+  builds, backend credentials or private files are included.
+- Changes are limited to WishApp pages, assets and its app-directory entry.
+  Watchover and Keepsake policies and the shared studio design are unchanged.
+- Static HTML/CSS with the existing local script and fonts; no build, remote
+  tracking script, embedded account flow or new runtime package is needed.
+- Validation: all ten pages checked at 320, 390, 768 and 1440 pixels (40 cases)
+  without horizontal overflow or broken images. Checked 221 local links and
+  fragments, mobile navigation/Escape, JavaScript-disabled policy access and
+  absence of third-party page requests. Reviewed desktop/mobile screenshots.
