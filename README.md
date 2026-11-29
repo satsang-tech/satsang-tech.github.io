@@ -103,3 +103,12 @@ from being combined with updated markup; update it when changing shared assets.
   without horizontal overflow or broken images. Checked 221 local links and
   fragments, mobile navigation/Escape, JavaScript-disabled policy access and
   absence of third-party page requests. Reviewed desktop/mobile screenshots.
+
+## WishApp developer identity — November 29, 2026
+
+WishApp's public developer name is Satsang Technology, Nagpur, Maharashtra,
+India, as directed by the app owner. Updated the WishApp overview, policy and
+shared app-directory studio attribution. Existing privacy-request email contacts
+and the seven-business-day deletion commitment are retained. The published
+Android application ID remains `com.satishranka.wishapp` for update continuity;
+the displayed developer name does not rename that identifier.
